@@ -34,8 +34,9 @@ I am a Full-Stack Software Engineer building web and mobile applications, integr
 <br />
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=onerandomd3v&theme=dark&hide_border=true&background=0D1117&ring=7FFF00&fire=7FFF00&currStreakNum=FFFFFF&currStreakLabel=7FFF00&sideNums=FFFFFF&sideLabels=FFFFFF&dates=8b949e" alt="GitHub Streak" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=onerandomd3v&theme=dark&hide_border=true&bg_color=0D1117&title_color=7FFF00&text_color=FFFFFF" alt="Top Languages" />
+  <a href="https://github.com/onerandomd3v">View my GitHub contributions</a>
+  &nbsp;·&nbsp;
+  <a href="https://onerandomdev.cv">View my live portfolio stats</a>
 </div>
 
 ---
