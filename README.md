@@ -36,9 +36,6 @@ I am a Full-Stack Software Engineer building web and mobile applications, integr
 <div align="center">
   <img src="https://onerandomdev.cv/api/github-stats-card?v=1" alt="Current-year GitHub contributions, current streak, and longest streak" />
   <br />
-  <a href="https://github.com/onerandomd3v">GitHub profile</a>
-  &nbsp;·&nbsp;
-  <a href="https://onerandomdev.cv">Live portfolio</a>
 </div>
 
 ---
