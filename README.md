@@ -1,10 +1,10 @@
 ## Projects
-- **[Twizrr](https://waitlist.twizrr.com)** *(private repo)* — Social media app for people, creators, and businesses.
+- **[Twizrr](https://waitlist.twizrr.com)** *(twiza)* — Social media app for people, creators, and businesses.
 - **[FishEye](https://github.com/onerandomd3v/FishEye)** — Cybersecurity system for contextual detection and explainable investigation of suspicious insider banking activity.
 - **[SiteThread](https://github.com/onerandomd3v/SiteThread)** — Construction field agent that turns Long site videos into project reports. 
 - **[Signa](https://github.com/onerandomd3v/signa)** — Real-time community intelligence, with relevant alerts. 
 - **[Limbuzz](https://limbuzztech.com)** — Offline peronal-safety andoid app.
-- [DialAI](https://dailai.vercel.app) - Offline-first AI assistant you can access via phone (USSD, SMS, voice).
+- [DialAI](https://github.com/onerandomd3v/dial-ai) - Offline-first AI assistant you can access via phone (USSD, SMS, voice).
 - [LineageGuard](https://github.com/coded-devs/lineageguard.git) - An impact analysis tool that predicts the downstream of schema changes by walking through your **[OpenMetadata](https://github.com/open-metadata/OpenMetadata.git)** lineage graph.
 - [AmeenFolio](https://onerandomdev.cv) My portfolio with an AI CMS.
 - [ArticlesOnX](https://github.com/onerandomdevv/articlesonx.git) - Download Twitter articles, convert to PDF, and save to your phone.
